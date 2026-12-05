@@ -11,15 +11,15 @@
         {
           "title": "Responsable de tus datos",
           "paragraphs": [
-            "Responsable: {legalName}, con domicilio en {address}. Para cualquier duda sobre tus datos escribe a {email}.",
-            "Fecha de última actualización: 7 de noviembre de 2026."
+            "Responsable: {legalName}, con domicilio en {address}. Nuestro Departamento de Datos Personales atiende tus dudas y solicitudes en {email}.",
+            "Fecha de última actualización: 5 de diciembre de 2026."
           ]
         },
         {
           "title": "Dos papeles distintos",
           "paragraphs": [
             "Somos responsables de los datos de los dueños y el personal de los talleres que usan {brand}, de quienes nos escriben y de quienes visitan este sitio.",
-            "Somos encargados de los datos de los clientes y de los vehículos que cada taller captura en la aplicación. El taller es el responsable de esos datos y debe tener su propio aviso de privacidad para sus clientes. Nosotros solo los tratamos por instrucción del taller, para prestarle el servicio."
+            "Somos encargados de los datos de los clientes y de los vehículos que cada taller captura en la aplicación. El taller es el responsable de esos datos y debe tener su propio aviso de privacidad para sus clientes; {brand} lo muestra en el presupuesto, la membresía y el acceso de clientes cuando el taller lo registra. Nosotros solo los tratamos por instrucción del taller, para prestarle el servicio."
           ]
         },
         {
@@ -28,7 +28,7 @@
             "Visitantes del sitio: dirección IP, tipo de dispositivo y navegador, y páginas visitadas, solo si aceptas las cookies de analítica o publicidad.",
             "Contacto y ventas: nombre, correo electrónico, teléfono móvil, nombre del taller, número estimado de usuarios, tu mensaje y la dirección IP desde la que enviaste el formulario.",
             "Registro: correo electrónico, nombre del dueño, nombre del taller y dirección IP. Si entras con Google, recibimos tu nombre y correo de tu cuenta de Google.",
-            "Usuarios del taller: nombre, usuario, correo, puesto, especialidades y, cuando el taller los captura, sueldo. Si vinculas Telegram, guardamos tu identificador y nombre de Telegram, y los audios y textos que envías para crear presupuestos.",
+            "Usuarios del taller: nombre, usuario, correo, puesto, especialidades y, cuando el taller los captura, sueldo. Si vinculas Telegram, guardamos tu identificador y nombre de Telegram, y los audios y textos que envías para crear presupuestos; las notas de voz se borran a los 90 días.",
             "Clientes del taller (como encargados): nombre, teléfono, correo, datos del vehículo (marca, modelo, año, color, placas, VIN, kilometraje), inspecciones, fotografías de recepción, presupuestos y pagos.",
             "Cobro de suscripciones: Stripe procesa tu tarjeta. Nosotros no guardamos el número de tarjeta; solo identificadores de cliente y suscripción.",
             "Datos financieros o patrimoniales: el sueldo de usuarios y los pagos que el taller registra. No recabamos datos personales sensibles."
@@ -45,20 +45,21 @@
         {
           "title": "Con quién compartimos datos",
           "paragraphs": [
-            "Solo con proveedores que nos ayudan a operar y que tratan los datos por nuestra cuenta: Stripe (cobros), Google (inicio de sesión y analítica), Meta y otras plataformas de publicidad (a las que podemos enviar tu correo o teléfono, cifrados, para anuncios y mensajes, solo con tu consentimiento), DigitalOcean (alojamiento), Telegram (si usas el bot) y nuestro proveedor de correo.",
+            "Solo con proveedores que nos ayudan a operar y que tratan los datos por nuestra cuenta: Stripe (cobros), Google (inicio de sesión y analítica), Meta y otras plataformas de publicidad (a las que podemos enviar tu correo o teléfono, cifrados, para anuncios y mensajes, solo con tu consentimiento), DigitalOcean (alojamiento), Telegram (si usas el bot), Anthropic (lectura de presupuestos en PDF o foto, cuando el taller usa esa función), OpenAI (transcripción de notas de voz del bot) e IONOS (envío de correo).",
             "Algunos están fuera de México, por lo que tus datos pueden transferirse al extranjero. No vendemos tus datos. Compartiremos datos con autoridades solo cuando la ley lo exija."
           ]
         },
         {
           "title": "Cuánto tiempo los conservamos",
           "paragraphs": [
-            "Mientras tu cuenta esté activa. Al cancelarla, los borramos o anonimizamos salvo lo que la ley nos obligue a guardar, como registros de cobro por cinco años. Los datos de prospectos sin respuesta se eliminan después de un periodo razonable y la dirección IP de formularios se elimina a los 90 días."
+            "Mientras tu cuenta esté activa. Si cancelas tu cuenta de taller, la cerramos y durante 30 días puedes pedir reabrirla; después anonimizamos los datos de tus clientes y de tu personal y borramos tus archivos. Conservamos solo lo que la ley nos obliga a guardar, como registros de cobro por cinco años y el registro del reloj checador.",
+            "La dirección IP de formularios se elimina a los 90 días; los registros que no se confirmaron, a los 90 días; los datos de prospectos que no se volvieron clientes, 12 meses después del último contacto; las notas de voz del bot, a los 90 días; y los datos de saldos sin pagar, 72 meses después de la última operación."
           ]
         },
         {
           "title": "Tus derechos ARCO",
           "paragraphs": [
-            "Puedes Acceder, Rectificar, Cancelar u Oponerte al tratamiento de tus datos, y revocar tu consentimiento o limitar su uso. Escribe a {email}. El procedimiento está en la página de Derechos ARCO. Si eres cliente de un taller, escríbele primero al taller, que es el responsable de tus datos."
+            "Puedes Acceder, Rectificar, Cancelar u Oponerte al tratamiento de tus datos, y revocar tu consentimiento o limitar su uso. Escribe a {email}. Te respondemos en un máximo de 20 días y, si procede, lo hacemos efectivo en los 15 días siguientes. El procedimiento está en la página de Derechos ARCO. Si eres cliente de un taller, escríbele primero al taller, que es el responsable de tus datos."
           ]
         },
         {
