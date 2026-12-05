@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased - 2026-12-05
+- Privacy notice (LFPDPPP review): names the Departamento de Datos Personales; adds Anthropic, OpenAI and IONOS to the providers; real retention periods (form IP 90 days, unconfirmed signups 90 days, prospects 12 months, bot voice notes 90 days, unpaid balances 72 months); account closing with a 30-day blocking period; ARCO answer deadlines (20 + 15 days); each workshop's own notice shown in the app. Updated date: 5 December 2026.
+
 ## 1.1.0 - 2026-10-27
 - Hero copy: new eyebrow, headline and paragraph; footer tagline "El ERP de tu taller automotriz".
 - Demo video block on the home and the 3D check-in page (WebM/MP4 + poster, pause button, reduced-motion safe).
