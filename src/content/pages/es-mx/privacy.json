@@ -11,7 +11,7 @@
         {
           "title": "Responsable de tus datos",
           "paragraphs": [
-            "Responsable: {legalName}, con domicilio en {address}. Nuestro Departamento de Datos Personales atiende tus dudas y solicitudes en {email}.",
+            "Responsable: {legalName} (persona física), con domicilio en {address}. Nuestro Departamento de Datos Personales atiende tus dudas y solicitudes en {email}.",
             "Fecha de última actualización: 5 de diciembre de 2026."
           ]
         },
