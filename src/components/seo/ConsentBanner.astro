@@ -10,7 +10,6 @@ import { t } from '@/i18n';
       <p>{t.consent.text} <a href={site.href.page('cookies')}>{t.consent.policy}</a></p>
       <div class="consent__prefs" id="consent-prefs" hidden>
         <label><input type="checkbox" id="consent-a" /> {t.consent.analytics}</label>
-        <label><input type="checkbox" id="consent-m" /> {t.consent.marketing}</label>
         <button type="button" class="btn btn--outline" id="consent-save">{t.consent.save}</button>
       </div>
       <div class="consent__actions" id="consent-actions">
@@ -29,11 +28,9 @@ import { t } from '@/i18n';
     var prefs = document.getElementById('consent-prefs');
     var actions = document.getElementById('consent-actions');
     var a = document.getElementById('consent-a');
-    var m = document.getElementById('consent-m');
     function show(config) {
       var s = c.get() || {};
       a.checked = !!s.a;
-      m.checked = !!s.m;
       prefs.hidden = !config;
       actions.hidden = config;
       box.hidden = false;
@@ -43,10 +40,10 @@ import { t } from '@/i18n';
       c.set(p);
       box.hidden = true;
     }
-    document.getElementById('consent-accept').onclick = function () { done({ a: 1, m: 1 }); };
-    document.getElementById('consent-reject').onclick = function () { done({ a: 0, m: 0 }); };
+    document.getElementById('consent-accept').onclick = function () { done({ a: 1 }); };
+    document.getElementById('consent-reject').onclick = function () { done({ a: 0 }); };
     document.getElementById('consent-config').onclick = function () { show(true); };
-    document.getElementById('consent-save').onclick = function () { done({ a: a.checked ? 1 : 0, m: m.checked ? 1 : 0 }); };
+    document.getElementById('consent-save').onclick = function () { done({ a: a.checked ? 1 : 0 }); };
     box.addEventListener('keydown', function (e) { if (e.key === 'Escape' && c.get()) box.hidden = true; });
     document.querySelectorAll('[data-consent-open]').forEach(function (b) {
       b.hidden = false;
