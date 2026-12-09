@@ -1,8 +1,8 @@
 ---
 import { business } from '@/lib/business';
 
-const { gtm, ga4, metaPixel } = business.analytics;
-const ids = { gtm, ga4, pixel: metaPixel };
+const { gtm, ga4 } = business.analytics;
+const ids = { gtm, ga4 };
 ---
 {business.hasTracking && (
   <script is:inline define:vars={{ ids }}>
@@ -34,8 +34,8 @@ const ids = { gtm, ga4, pixel: metaPixel };
         });
       }
       function apply(p) {
-        var a = p.a ? 'granted' : 'denied', m = p.m ? 'granted' : 'denied';
-        gtag('consent', 'update', { analytics_storage: a, ad_storage: m, ad_user_data: m, ad_personalization: m });
+        // No ad platform is connected: ads consent always stays denied.
+        gtag('consent', 'update', { analytics_storage: p.a ? 'granted' : 'denied' });
         if (p.a && !loaded.g) {
           loaded.g = 1;
           if (ids.gtm) {
@@ -47,17 +47,8 @@ const ids = { gtm, ga4, pixel: metaPixel };
             gtag('config', ids.ga4, { anonymize_ip: true });
           }
         }
-        if (p.m && ids.pixel && !loaded.f) {
-          loaded.f = 1;
-          var n = w.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
-          if (!w._fbq) w._fbq = n;
-          n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
-          script('https://connect.facebook.net/en_US/fbevents.js');
-          n('init', ids.pixel);
-          n('track', 'PageView');
-        }
         if (!p.a) wipe(/^(_ga|_gid|_gat)/);
-        if (!p.m) wipe(/^_fbp$/);
+        wipe(/^_fbp$/);
       }
       w.yuriConsent = {
         get: read,
