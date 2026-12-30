@@ -1142,6 +1142,17 @@ svg {
   font-size: 0.9375rem;
 }
 
+.plan__billing {
+  font-weight: 600;
+  color: var(--ink);
+}
+.plan__fee {
+  display: block;
+  margin-top: 0.25rem;
+  font-weight: 400;
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
 .plan__limits {
   font-weight: 600;
 }

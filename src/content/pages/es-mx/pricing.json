@@ -17,18 +17,19 @@
           "name": "Taller",
           "price": "$890",
           "unit": "MXN al mes",
+          "billing": "Se paga por año: $10,680 MXN",
+          "fee": "Más $890 MXN de incorporación cada año, no reembolsable",
           "users": "Hasta 3 usuarios",
           "branches": "1 sucursal",
           "featured": true,
           "features": [
             "Presupuestos",
             "Órdenes de trabajo",
-            "Reloj checador incluido",
-            "Pago anual: $10,680 MXN"
+            "Reloj checador incluido"
           ],
           "cta": {
-            "label": "Crear cuenta",
-            "href": "app:signup"
+            "label": "Unirme a la lista de espera",
+            "href": "app:signup:TALLER"
           }
         },
         {
@@ -36,18 +37,19 @@
           "name": "Pro",
           "price": "$1,590",
           "unit": "MXN al mes",
+          "billing": "Se paga por año: $19,080 MXN",
+          "fee": "Más $890 MXN de incorporación cada año, no reembolsable",
           "users": "Hasta 10 usuarios",
           "branches": "2 sucursales",
           "featured": false,
           "features": [
             "Todo lo del plan Taller",
             "Métricas",
-            "Bot de Telegram",
-            "Pago anual: $19,080 MXN"
+            "Bot de Telegram"
           ],
           "cta": {
-            "label": "Crear cuenta",
-            "href": "app:signup"
+            "label": "Unirme a la lista de espera",
+            "href": "app:signup:PRO"
           }
         },
         {
@@ -108,7 +110,7 @@
         "href": "app:sales"
       },
       "secondary": {
-        "label": "Crear cuenta",
+        "label": "Unirme a la lista de espera",
         "href": "app:signup"
       }
     }

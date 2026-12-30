@@ -19,7 +19,7 @@ export const GET: APIRoute = () => {
       .map((p) => `- [${p.data.title}](${site.href.abs(site.href.page(site.pageKey(p.id)))}): ${p.data.seoDescription}`),
     '',
     '## Aplicación',
-    `- [Crear cuenta](${business.appSignup})`,
+    `- [Unirme a la lista de espera](${business.appSignup})`,
     `- [Iniciar sesión](${business.appLogin})`,
     '',
   ];

@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased - 2026-12-24
+- Sign-up buttons say "Unirme a la lista de espera" while self-serve signup is closed in the app (they said "Crear cuenta"). Change them back when `SIGNUP_OPEN=true`.
+- The Taller and Pro buttons send the plan (`app:signup:TALLER`, `app:signup:PRO`), so the waitlist shows it.
+- The yearly charge moved from the feature list to right under the monthly price, with the yearly $890 MXN onboarding fee next to it.
+- The closing block of the home no longer says "Crea tu cuenta"; the 3D video description no longer mentions a cursor.
+
 ## Unreleased - 2026-12-05
 - Privacy notice (LFPDPPP review): names the Departamento de Datos Personales; adds Anthropic, OpenAI and IONOS to the providers; real retention periods (form IP 90 days, unconfirmed signups 90 days, prospects 12 months, bot voice notes 90 days, unpaid balances 72 months); account closing with a 30-day blocking period; ARCO answer deadlines (20 + 15 days); each workshop's own notice shown in the app. Updated date: 5 December 2026.
 
