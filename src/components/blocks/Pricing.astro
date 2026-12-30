@@ -21,6 +21,7 @@ const Inner = level === 1 ? 'h2' : 'h3';
         <li class:list={['plan', { 'plan--featured': plan.featured }]} data-reveal style={`--i:${i}`}>
           <Inner class="plan__name">{plan.name}</Inner>
           <p class="plan__price"><span class="plan__amount">{plan.price}</span> <span class="plan__unit">{plan.unit}</span></p>
+          {plan.billing && <p class="plan__billing">{plan.billing}{plan.fee && <span class="plan__fee">{plan.fee}</span>}</p>}
           <p class="plan__limits">{plan.users} · {plan.branches}</p>
           <ul class="plan__features">
             {plan.features.map((f) => <li><Icon name="check" size={18} /><span>{fill(f)}</span></li>)}

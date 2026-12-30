@@ -11,7 +11,7 @@
       "title": "El manejo de tu taller al alcance de tu mano",
       "lede": "{brand} controla Empleados, Tareas, Gastos, Presupuestos, status y entregas en un solo lugar.",
       "primary": {
-        "label": "Crear cuenta",
+        "label": "Unirme a la lista de espera",
         "href": "app:signup"
       },
       "secondary": {
@@ -124,7 +124,7 @@
         "poster": "/media/mazda3-hatchback-3d-poster.jpg",
         "width": 636,
         "height": 342,
-        "description": "Video sin audio de 7 segundos. Un modelo 3D de un Mazda 3 Hatchback gris gira para mostrarse de atrás, de frente y de lado. Al pasar el cursor sobre las llantas y la salpicadera, esas piezas se resaltan en rosa, como en la recepción del vehículo."
+        "description": "Video sin audio de 7 segundos. Un modelo 3D de un Mazda 3 Hatchback gris gira para mostrarse de atrás, de frente y de lado. Al señalar las llantas y la salpicadera, esas piezas se resaltan en rosa, como en la recepción del vehículo."
       }
     },
     {
@@ -255,18 +255,19 @@
           "name": "Taller",
           "price": "$890",
           "unit": "MXN al mes",
+          "billing": "Se paga por año: $10,680 MXN",
+          "fee": "Más $890 MXN de incorporación cada año, no reembolsable",
           "users": "Hasta 3 usuarios",
           "branches": "1 sucursal",
           "featured": true,
           "features": [
             "Presupuestos",
             "Órdenes de trabajo",
-            "Reloj checador incluido",
-            "Pago anual: $10,680 MXN"
+            "Reloj checador incluido"
           ],
           "cta": {
-            "label": "Crear cuenta",
-            "href": "app:signup"
+            "label": "Unirme a la lista de espera",
+            "href": "app:signup:TALLER"
           }
         },
         {
@@ -274,18 +275,19 @@
           "name": "Pro",
           "price": "$1,590",
           "unit": "MXN al mes",
+          "billing": "Se paga por año: $19,080 MXN",
+          "fee": "Más $890 MXN de incorporación cada año, no reembolsable",
           "users": "Hasta 10 usuarios",
           "branches": "2 sucursales",
           "featured": false,
           "features": [
             "Todo lo del plan Taller",
             "Métricas",
-            "Bot de Telegram",
-            "Pago anual: $19,080 MXN"
+            "Bot de Telegram"
           ],
           "cta": {
-            "label": "Crear cuenta",
-            "href": "app:signup"
+            "label": "Unirme a la lista de espera",
+            "href": "app:signup:PRO"
           }
         },
         {
@@ -355,10 +357,10 @@
     },
     {
       "type": "cta",
-      "title": "Empieza con tu taller hoy",
-      "text": "Crea tu cuenta y deja de preguntar de mesa en mesa qué pasa con cada auto.",
+      "title": "Lleva {brand} a tu taller",
+      "text": "Deja de preguntar de mesa en mesa qué pasa con cada auto. Únete a la lista y nosotros te contactamos.",
       "primary": {
-        "label": "Crear cuenta",
+        "label": "Unirme a la lista de espera",
         "href": "app:signup"
       },
       "secondary": {

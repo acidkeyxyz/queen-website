@@ -99,6 +99,8 @@ const blocks = z.array(
             name: z.string(),
             price: z.string(),
             unit: z.string(),
+            billing: z.string().optional(),
+            fee: z.string().optional(),
             users: z.string(),
             branches: z.string(),
             featured: z.boolean().default(false),
